@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "lime_matcha",
+  "name": "青柠抹茶",
+  "background_mode": "gradient_two",
+  "start_color": "#EFF5D7",
+  "middle_color": "#EAF6F3",
+  "end_color": "#D0E5C3",
+  "gradient_angle": 135,
+  "accent_color": "#96B47C",
+  "panel_color": "#FFFFFF",
+  "panel_opacity": 0.8,
+  "panel_radius": 12,
+  "button_radius": 8,
+  "shadow_strength": "light",
+  "text_color_mode": "auto",
+  "text_color": "#30463F",
+  "font_family": "Microsoft YaHei UI",
+  "font_size": 13,
+  "animation_enabled": true,
+  "canvas_background": "#808080"
+}

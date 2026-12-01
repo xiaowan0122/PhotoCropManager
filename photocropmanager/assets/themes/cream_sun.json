@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "cream_sun",
+  "name": "奶油暖阳",
+  "background_mode": "gradient_two",
+  "start_color": "#FFF5D9",
+  "middle_color": "#EAF6F3",
+  "end_color": "#F1DFC6",
+  "gradient_angle": 135,
+  "accent_color": "#C5A679",
+  "panel_color": "#FFFFFF",
+  "panel_opacity": 0.8,
+  "panel_radius": 12,
+  "button_radius": 8,
+  "shadow_strength": "light",
+  "text_color_mode": "auto",
+  "text_color": "#30463F",
+  "font_family": "Microsoft YaHei UI",
+  "font_size": 13,
+  "animation_enabled": true,
+  "canvas_background": "#808080"
+}

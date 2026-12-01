@@ -1,0 +1,8 @@
+# Direct dependencies | Windows x64 / Python 3.12
+numpy==2.5.5
+pillow==13.0.0
+pyinstaller==6.22.3
+PySide6==6.10.2
+pytest==9.2.0
+rawpy==0.28.0
+tifffile==2026.11.26

@@ -1,0 +1,114 @@
+[
+  {
+    "file": "sony-a6000.arw",
+    "make": "Sony",
+    "model": "ILCE-6000",
+    "url": "https://raw.pixls.us/getfile.php/1971/nice/Sony - ILCE-6000 - 12bit 12bit compressed (3:2).ARW",
+    "sha256": "ce8b4957281a817d52a07a691e2468567b6c78223bd0b514ffc1c65b002b8d89",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "iphone-se.dng",
+    "make": "Apple",
+    "model": "iPhone SE",
+    "url": "https://raw.pixls.us/getfile.php/1207/nice/Apple - iPhone SE - 16bit (4:3).dng",
+    "sha256": "7a2a9747a0cb1537007233ce7e8b7233c5ee641d683b7b3da29e22387994a0d7",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "pixel4-xl.dng",
+    "make": "Google",
+    "model": "Pixel 4 XL",
+    "url": "https://raw.pixls.us/getfile.php/3502/nice/Google - Pixel 4 XL - 16bit (4:3).dng",
+    "sha256": "0c03a6c93b4b8593cd0e4426166e6389710007238b82eb23861ef191322f0c54",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "canon-7d.cr2",
+    "make": "Canon",
+    "model": "EOS 7D",
+    "url": "https://raw.pixls.us/getfile.php/129/nice/Canon - EOS 7D - sRAW2 (sRAW) (3:2).CR2",
+    "sha256": "3789b1ba5d880613104637c40a06619cd9f3b54b0cf62d2d95b9f9e885edcf6e",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "nikon.nef",
+    "make": "Nikon",
+    "model": "D40X",
+    "url": "https://raw.pixls.us/getfile.php/804/nice/Nikon - D40X - 12bit 12bit compressed (Lossy (type 1)) (3:2).NEF",
+    "sha256": "c3e4956f7e2d1f1b3f846b6ec9552678073db0bcaeb51132ec4c60bd2229d56e",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "fujifilm.raf",
+    "make": "Fujifilm",
+    "model": "X-E2S",
+    "url": "https://raw.pixls.us/getfile.php/745/nice/Fujifilm - X-E2S - 14bit 14bit uncompressed (3:2).RAF",
+    "sha256": "330fc84b597e7be6d7477aad5715705efaa99d4663eb05aa47e1250d6f421549",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "canon.cr3",
+    "make": "Canon",
+    "model": "PowerShot SX70 HS",
+    "url": "https://raw.pixls.us/getfile.php/3276/nice/Canon - PowerShot SX70 HS - RAW, 4:3 (4:3).CR3",
+    "sha256": "3b346078836f933f505338ba45965be17a39cac82bfffc7006db07e3af944839",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "panasonic.rw2",
+    "make": "Panasonic",
+    "model": "DMC-GF6",
+    "url": "https://raw.pixls.us/getfile.php/739/nice/Panasonic - DMC-GF6 - 4:3.RW2",
+    "sha256": "dace6b3818f00a5d4f7cc1cfc29744d15dcf7dd8684c882bea4a81c6ef670ad0",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "olympus.orf",
+    "make": "Olympus",
+    "model": "E-P3",
+    "url": "https://raw.pixls.us/getfile.php/241/nice/Olympus - E-P3 - 16bit (4:3).ORF",
+    "sha256": "540edabdd9d4e6ef8602f56443730cc3133d714dc4d3d2c607e2f0aa6be5cbcd",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "pentax.pef",
+    "make": "Pentax",
+    "model": "K-7",
+    "url": "https://raw.pixls.us/getfile.php/828/nice/Pentax - K-7 - 12bit (3:2).PEF",
+    "sha256": "b4adf98edf20c98222b80fe6a6523d7a65bdb7a704360351c3b2c0a0317bb4de",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "samsung.srw",
+    "make": "Samsung",
+    "model": "NX200",
+    "url": "https://raw.pixls.us/getfile.php/839/nice/Samsung - NX200 - 12bit (3:2).srw",
+    "sha256": "03563eadfe4ef32b5bf2a2850abb40b29fcc1f8d56b3b2ed92ef307b90d7d9dc",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "sony-high-res.arw",
+    "make": "Sony",
+    "model": "ILCE-7RM4",
+    "url": "https://raw.pixls.us/getfile.php/3478/nice/Sony - ILCE-7RM4 - 12bit 12bit uncompressed (3:2).ARW",
+    "sha256": "04918dfe85dc1da51f875d22030f39776e99ffa2af3d210b83659933234688fa",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "nikon.nrw",
+    "make": "Nikon",
+    "model": "Coolpix P330",
+    "url": "https://raw.pixls.us/getfile.php/912/nice/Nikon - Coolpix P330 - 12bit 12bit compressed ((7)) (4:3).NRW",
+    "sha256": "bff89a1a985c834f894b6bb2c7989ed265ab96c5f5a2e981a713d6fe836df3f0",
+    "license": "CC0 1.0"
+  },
+  {
+    "file": "generic-camera.raw",
+    "make": "GITUP",
+    "model": "GIT2",
+    "url": "https://raw.pixls.us/getfile.php/737/nice/GITUP - GIT2 - 4:3.RAW",
+    "sha256": "612f1bb9c5a9fea7114113fb094241711b322aea6ec97aeee5bf7fd284163980",
+    "license": "CC0 1.0"
+  }
+]

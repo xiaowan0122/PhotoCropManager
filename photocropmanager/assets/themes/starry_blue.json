@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "starry_blue",
+  "name": "星夜深蓝",
+  "background_mode": "gradient_two",
+  "start_color": "#202C43",
+  "middle_color": "#2D3951",
+  "end_color": "#37475E",
+  "gradient_angle": 135,
+  "accent_color": "#829AC8",
+  "panel_color": "#182338",
+  "panel_opacity": 0.8,
+  "panel_radius": 12,
+  "button_radius": 8,
+  "shadow_strength": "light",
+  "text_color_mode": "auto",
+  "text_color": "#ECF2FC",
+  "font_family": "Microsoft YaHei UI",
+  "font_size": 13,
+  "animation_enabled": true,
+  "canvas_background": "#808080"
+}

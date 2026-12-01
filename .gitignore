@@ -1,0 +1,42 @@
+.venv/
+.tools/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+build/
+dist/
+tests/generated/
+
+# Licensed camera binaries are reproduced by scripts.fetch_stage05_samples.
+tests/fixtures/raw/*.arw
+tests/fixtures/raw/*.cr2
+tests/fixtures/raw/*.cr3
+tests/fixtures/raw/*.dng
+tests/fixtures/raw/*.nef
+tests/fixtures/raw/*.nrw
+tests/fixtures/raw/*.orf
+tests/fixtures/raw/*.pef
+tests/fixtures/raw/*.raf
+tests/fixtures/raw/*.raw
+tests/fixtures/raw/*.rw2
+tests/fixtures/raw/*.srw
+tests/fixtures/raw/.sample-index.json
+
+# Local release artifacts and version archives
+/release/
+/PhotoCropManager_Data/
+/archive/
+/docs/stage*-samples/
+*.cropjob
+*.cropjob.bak
+
+# Local settings, reports and captures
+PhotoCropManager_Data/
+/docs/screenshots/
+.env
+.env.*
+*.log
+*.pfx
+*.p12
+*.pem
+*.key
